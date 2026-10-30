@@ -1,0 +1,69 @@
+{
+  "evidence_origin": "Assistant Linux reference run; user Windows training has not yet been supplied.",
+  "reference_run": {
+    "status": "completed debug budget",
+    "seed": 42,
+    "updates": 128,
+    "consumed_target_tokens": 8192,
+    "parameters": 59072,
+    "initial_validation": {
+      "loss": 6.244326379693441,
+      "perplexity": 515.0821382497882,
+      "target_count": 4505
+    },
+    "final_validation": {
+      "loss": 5.352697294322024,
+      "perplexity": 211.17713725142497,
+      "target_count": 4505
+    },
+    "training_step_seconds": 0.5408828009999525,
+    "training_target_tokens_per_second": 15145.610074594922,
+    "training_worker_peak_rss_mib": 293.32421875,
+    "memory_scope": "peak RSS of this worker; unavailable via resource on Windows",
+    "checkpoint_reload": "passed",
+    "torch_version": "2.2.2+cpu",
+    "python_version": "3.12.14",
+    "os": "Linux",
+    "limitations": "one seed; prefix debug subset; no A/B/C or size ablation; no coherence claim",
+    "generation": {
+      "prompt": "Once upon a time",
+      "temperature": 0.8,
+      "top_k": 20,
+      "seed": 142,
+      "text": "Once upon a timeuc uneguatdy uetol susd rusred grgge y fgf t "
+    },
+    "resource_provenance": "First completed training invocation; saved before the completed-run cache check."
+  },
+  "first_command_wall_seconds": 26.49,
+  "unit_tests": {
+    "command": "python -m unittest discover -v",
+    "count": 25,
+    "result": "passed",
+    "observed_seconds": 0.574
+  },
+  "resume_equivalence": {
+    "comparison": "half run plus fresh-process resume vs an uninterrupted run",
+    "all_model_tensors_exactly_equal": true,
+    "torch_rng_exactly_equal": true,
+    "sampler_rng_exactly_equal": true,
+    "primary_targets": 8192,
+    "separate_verification_targets": 8192
+  },
+  "completed_run_rerun": {
+    "model_weights_unchanged": true,
+    "target_counter_still": 8192
+  },
+  "user_supplied_windows_evidence": {
+    "python": "3.11.9",
+    "torch": "2.2.2+cpu",
+    "tokenizer_tests": 19,
+    "learner_checks": 5,
+    "single_head_checks": "passed",
+    "multi_head_block_and_gradients": "passed",
+    "full_model_forward_causality_gradients": "passed",
+    "toy_model_parameters": 44736,
+    "toy_pretraining_loss": 5.67,
+    "tinystories_training": "not yet supplied"
+  },
+  "dataset_source": "https://huggingface.co/datasets/roneneldan/TinyStories/tree/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+}

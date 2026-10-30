@@ -1,0 +1,14 @@
+{
+  "stage": "first debug training milestone",
+  "evidence_file": "debug_baseline_reference.json",
+  "unit_tests": {
+    "command": "python -m unittest discover -v",
+    "count": 25,
+    "result": "passed",
+    "observed_seconds": 0.574
+  },
+  "windows_training": "not yet supplied",
+  "data_quality_comparisons": "not run",
+  "cloud_deployment": "not built or deployed",
+  "github_actions": "configured; not run on GitHub"
+}

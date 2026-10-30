@@ -1,0 +1,7 @@
+{
+  "corpus_path": "data/toy_corpus.json",
+  "vocab_size": 288,
+  "min_frequency": 2,
+  "add_eos": true,
+  "output_dir": "runs/tokenizer_demo"
+}

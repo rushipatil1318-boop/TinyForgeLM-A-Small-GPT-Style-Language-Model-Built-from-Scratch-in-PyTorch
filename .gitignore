@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+runs/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.parquet
+.ipynb_checkpoints/
