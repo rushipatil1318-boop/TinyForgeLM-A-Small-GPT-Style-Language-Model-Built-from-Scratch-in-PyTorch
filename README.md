@@ -100,19 +100,16 @@ Generation is still poor; the actual unedited sample is in the report. This
 small run verifies the pipeline. It establishes no data-quality conclusion,
 coherence score, seed variation or large-model performance claim.
 
-## Tests and earlier lessons
+## Tests
 
 ```bash
 python -m unittest discover -v
 ```
 
-This runs 25 unit tests without downloading TinyStories. Earlier guided commands
-remain available: `python -m scripts.tokenizer_demo`,
-`python -m exercises.check_lesson01`, `python -m tinyforgelm.attention` when the
-single-head lesson file is present, and
-`python -m tinyforgelm.transformer_blocks`.
-Run the toy tokenizer demo before `python -m tinyforgelm.model`, whose teaching
-checks load that saved toy tokenizer.
+This runs 25 unit tests without downloading TinyStories. Other quick checks:
+`python -m scripts.tokenizer_demo` and `python -m tinyforgelm.transformer_blocks`.
+Run the toy tokenizer demo before `python -m tinyforgelm.model`, whose
+self-checks load that saved toy tokenizer.
 
 ## Files and outputs
 
@@ -123,7 +120,6 @@ checks load that saved toy tokenizer.
 - `scripts/train_debug.py`: AdamW, validation, logging, checkpoints, resume and generation.
 - `scripts/run_debug_baseline.py`: starts and resumes two separate Python workers.
 - `configs/train_debug.json`: all data and training choices.
-- `docs/lesson_training_mr.md`: Marathi run guide and concept explanations.
 
 Generated files stay under `runs/tinystories_debug/`, already ignored by Git:
 `data/manifest.json`, frozen `data/tokenizer.json`, token streams,
@@ -143,9 +139,7 @@ Do not relabel it as whole-system memory or GPU memory.
 Compare raw / deduplicated / filtered-plus-deduplicated data with the same frozen
 tokenizer, architecture, budget, optimizer settings and evaluation. Add a separate
 data-size ablation, multiple seeds, fixed-prompt repetition/coherence evaluation
-and fuller resource measurements. See `docs/research_protocol.md` from lesson 1.
+and fuller resource measurements. See `docs/research_protocol.md`.
 Consider scale and cloud training after profiling. A public inference demo comes
 after an evaluated checkpoint and deployment checks.
 
-Keep `In Progress` visible on GitHub and the CV. Record your own run outputs,
-implementation work, explanations and review feedback in your learning log.
